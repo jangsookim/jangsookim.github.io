@@ -215,7 +215,7 @@
 - [[https://automorphy.github.io/al-folio/][Kyu-Hwan Lee]]
 - Nakyung Lee
 - [[https://sites.google.com/site/lsjin1986/seung-jin-lees-hompage][Seung Jin Lee]]
-- Jing Liu
+- [[https://liujingsweet.github.io/Jing-Liu-homepage/][Jing Liu]]
 - [[https://www.math.uwaterloo.ca/~omandels/][Olya Mandelshtam]]
 - [[https://pi.math.cornell.edu/~karola/][Karola Mészáros]]
 - [[https://math.univ-lyon1.fr/~nadeau/][Philippe Nadeau]]
